@@ -1,0 +1,248 @@
+:root {
+  --page-bg-outside: #1a1a1a;
+  --text-color-main: #ffffff;
+  --btn-bg-color: #000000; 
+  --btn-text-color: #f1f1f1;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  width: 100%;
+  background-color: var(--page-bg-outside);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+.user-page-root {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  min-height: 100vh;
+  box-sizing: border-box;
+}
+
+.user-page-content {
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  width: 100%;
+  max-width: 550px;
+  min-height: 100vh;
+  margin: 0 auto;
+  overflow: hidden;
+  box-sizing: border-box;
+  padding: 60px 20px 40px 20px;
+  background-color: #000000;
+}
+
+.user-page-bg-container {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+  overflow: hidden;
+  background-color: #000000;
+}
+
+.user-page-blurred-bg {
+  position: absolute;
+  top: -10%;
+  left: -10%;
+  width: 120%;
+  height: 120%;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  filter: blur(25px) saturate(40%) brightness(55%);
+  transform: scale(1.1);
+  z-index: 1;
+}
+
+.user-page-bg-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 2;
+  background: 
+    radial-gradient(circle, rgba(0,0,0,0.1) 0%, rgba(0,0,0,0.6) 100%),
+    linear-gradient(rgba(0,0,0,0.2), rgba(0,0,0,0.3));
+}
+
+.user-page-inner {
+  position: relative;
+  z-index: 3;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  align-items: center;
+  text-align: center;
+}
+
+.user-page-profile {
+  margin-top: 50px;
+  margin-bottom: 32px;
+  width: 100%;
+}
+
+.user-page-title {
+  color: var(--text-color-main);
+  font-size: 24px;
+  font-weight: 700;
+  margin: 0;
+  text-shadow: 0 2px 4px rgba(0,0,0,0.6);
+}
+
+.user-page-avatar {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  margin: 0 auto 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  background-color: #57575723;
+  border: 2px solid rgba(255,255,255,0.05);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.5);
+}
+
+.user-page-avatar-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.user-page-avatar-placeholder {
+  font-size: 36px;
+  color: #555;
+}
+
+.user-page-links {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.user-page-link-btn {
+  display: block;
+  width: 100%;
+  box-sizing: border-box;
+  text-decoration: none;
+  text-align: center;
+  padding: 18px;
+  font-size: 15px;
+  font-weight: 600;
+  transition: all 0.25s ease;
+  background-color: var(--btn-bg-color);
+  color: var(--btn-text-color);
+  border-radius: 8px;
+  border: none; 
+  box-shadow: none;
+}
+
+.user-page-link-btn:hover {
+  background-color: #0a0a0a;
+  transform: translateY(-1px);
+}
+
+.user-page-link-btn:active {
+  transform: translateY(1px);
+  background-color: #000000;
+}
+
+.user-page-footer {
+  position: relative;
+  z-index: 3;
+  margin-top: auto;
+  padding-top: 60px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  width: 100%;
+}
+
+.user-page-powered {
+  color: #fff;
+  text-decoration: none;
+  font-size: 14px;
+  opacity: 0.8;
+  transition: opacity 0.2s;
+}
+
+.user-page-powered:hover {
+  opacity: 1;
+}
+
+.user-page-footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 16px;
+}
+
+.user-page-footer-links a {
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 12px;
+  opacity: 0.5;
+  transition: opacity 0.2s;
+}
+
+.user-page-footer-links a:hover {
+  opacity: 1;
+}
+
+@media (max-width: 1400px) {
+  .user-page-content {
+    max-width: 100%;
+    padding: 60px 30px 40px 30px;
+  }
+  
+  .user-page-inner {
+    max-width: 800px;
+    margin: 0 auto;
+    width: 100%;
+  }
+
+  .user-page-link-btn {
+    padding: 26px;
+  }
+}
+
+@media (max-width: 1000px) {
+  .user-page-link-btn {
+    padding: 24px;
+  }
+}
+
+@media (max-width: 380px) {
+  .user-page-content {
+    padding: 40px 16px 30px 16px; 
+  }
+  
+  .user-page-avatar {
+    width: 75px;
+    height: 75px;
+  }
+  
+  .user-page-title {
+    font-size: 20px;
+  }
+  
+  .user-page-link-btn {
+    padding: 14px;
+    font-size: 14px;
+  }
+
+  .user-page-footer {
+    padding-top: 40px;
+  }
+}

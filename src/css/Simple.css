@@ -1,0 +1,83 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.pnf-special {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    color: #111111;
+    line-height: 1.6;
+    background-color: #fafafa;
+    -webkit-font-smoothing: antialiased;
+    width: 100%;
+    height: 100vh;
+    padding: 50px;
+    padding-top: 100px;
+}
+
+.pnf-special h2, .pnf-special h1 {
+    text-align: center;
+    font-size: 28px;
+    font-weight: 700;
+    color: #1a1a1a;
+    margin-bottom: 16px;
+    letter-spacing: -0.5px;
+}
+
+.pnf-special p {
+    text-align: center;
+    font-size: 16px;
+    color: #555555;
+    max-width: 600px;
+    margin: 0 auto 24px auto;
+}
+
+.pnf-special a {
+    color: #8129D9;
+    text-decoration: none;
+    font-weight: 500;
+    position: relative;
+    transition: color 0.2s ease;
+}
+
+.pnf-special .center {
+    display: flex;
+    justify-content: center;
+}
+
+.pnf-special .center button {
+  width: 400px;
+  background-color: #8129D9;
+  color: white;
+  border: none;
+  border-radius: 30px;
+  padding: 16px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  /* margin-bottom: 32px; */
+  transition: opacity 0.2s;
+}
+
+.pnf-special a:hover {
+    color: #6a1eb8;
+}
+
+.pnf-special a::after {
+    content: '';
+    position: absolute;
+    width: 100%;
+    transform: scaleX(0);
+    height: 2px;
+    bottom: -2px;
+    left: 0;
+    background-color: #8129D9;
+    transform-origin: bottom right;
+    transition: transform 0.25s ease-out;
+}
+
+.pnf-special a:hover::after {
+    transform: scaleX(1);
+    transform-origin: bottom left;
+}

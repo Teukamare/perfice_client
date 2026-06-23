@@ -1,0 +1,7 @@
+node_modules
+
+git init --initial-branch=название бранча
+git remote add origin https://gitlab.com/логин/репозиторий
+git add .
+git commit -m ""
+git push -u origin main
